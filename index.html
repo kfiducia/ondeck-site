@@ -17,15 +17,17 @@
 </header>
 
 <p>On Deck reads the events on your iPhone's calendars and sets one alarm for each timed event
-that has an alert. Before the meeting, a countdown shows on your Lock Screen and in the Dynamic Island. Then the
-alarm rings, through Silent mode and Focus, until you tap Stop. On Deck is free, with no
-subscription, no account and no ads.</p>
+that has an alert. Before the meeting, a countdown shows on your Lock Screen and in the Dynamic
+Island. Then the alarm rings, through Silent mode and Focus, until you tap Stop. On Deck is
+free, with no subscription, no account and no ads.</p>
 
 <h2>When does the alarm ring?</h2>
 <p>When the meeting starts, by default. In Settings you can make it ring at the event's last
-calendar alert instead, or 1 to 10 minutes before the start. Calendar alerts never ring on
-their own: the earliest one starts the countdown, at most an hour ahead unless you change that
-limit in Settings.</p>
+calendar alert instead, or 1, 2, 5 or 10 minutes before the start.</p>
+<p>Your calendar alerts don't each set off an alarm of their own. The earliest one starts the
+countdown, at most an hour before the alarm unless you change that limit in Settings. If an
+event has no alert before the alarm (say only one at the time of the event), the countdown runs
+for 30 minutes; change that under With no earlier alert.</p>
 
 <h2>What about events with no alert?</h2>
 <p>They don't ring unless you choose a time under Events with no alert in Settings; that time
@@ -39,21 +41,23 @@ it back on.</p>
 <h2>Why did a meeting not ring?</h2>
 <ul>
   <li>The event has no alert, and Events with no alert in Settings is off.</li>
-  <li>All-day events, events you declined, and calendars you turned off in On Deck's Settings
-    never ring.</li>
-  <li>Open On Deck once after granting calendar and alarm access. It re-reads your calendars
-    whenever it opens and in the background, but iOS decides when background refreshes run.</li>
+  <li>All-day events, cancelled events, events you declined, and calendars you turned off in
+    On Deck's Settings never ring.</li>
+  <li>On Deck sets alarms for the next 48 hours, up to 40 at a time.</li>
+  <li>It re-reads your calendars whenever you open it, and in the background when iOS allows.
+    For events added on another device, add a Shortcuts automation that runs Sync meeting
+    alarms every hour.</li>
   <li>Check Settings &gt; Apps &gt; On Deck: Calendars must be Full Access and Alarms must be on.</li>
 </ul>
 
 <h2>Can I change the sound or snooze?</h2>
 <p>Yes. In On Deck's Settings pick the alarm sound and how long Snooze lasts (1, 2, 5 or 10
-minutes).</p>
+minutes). Meetings with a video call link show a Join button on the alarm in place of Snooze.</p>
 
 <h2>How do I see what's coming up?</h2>
-<p>Add the Up next widget to your Lock Screen: touch and hold the Lock Screen, tap Customize,
-then the widget row, and pick On Deck. Tap a meeting in the app or the widget to open its
-calendar event.</p>
+<p>Add the Up next widget: touch and hold the Lock Screen, tap Customize, choose the Lock Screen,
+tap the widget area and pick On Deck. It also comes in a Home Screen size. Tap the widget to
+open your next meeting, or tap any meeting in the app to open its calendar event.</p>
 
 <h2>Contact</h2>
 <p>Found a bug or have a question? <a href="https://github.com/kfiducia/ondeck-site/issues">Open
